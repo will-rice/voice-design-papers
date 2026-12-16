@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a0f2cc-f99b-7146-88d3-8a100d47c957
 
 # Papers
 
-The 30 most recent of 55 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 56 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                              | Source      |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| 2026-12-12T18:00:27+00:00 | arxiv:2612.20156v1 | [Irodori-TTS v5 Technical Report](papers/arxiv-2612-20156v1--b6acbdd0de02.md)                                                                                      | arxiv       |
 | 2026-11-10T10:04:47+00:00 | arxiv:2611.13845v1 | [Alania-2: Turkish text-to-speech with instant and fine-tuned voice cloning](papers/arxiv-2611-13845v1--0499c66acb76.md)                                           | arxiv       |
 | 2026-11-03T04:08:32+00:00 | arxiv:2611.04282v1 | [TTSonic: A Unified Framework for Composable and Controllable Speech Generation](papers/arxiv-2611-04282v1--c2351222fb67.md)                                       | arxiv       |
 | 2026-10-10T08:13:00+00:00 | arxiv:2610.14694v1 | [VoTSpeech: Decoupling Voice Design from Speech Generation in Instruction-Following TTS](papers/arxiv-2610-14694v1--34dbd449d7ba.md)                               | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 55 papers. Every paper is listed in [papers.csv](papers.cs
 | 2025-06-23T08:33:40+00:00 | arxiv:2506.21619v2 | [IndexTTS2: A Breakthrough in Emotionally Expressive and Duration-Controlled Auto-Regressive Zero-Shot Text-to-Speech](papers/arxiv-2506-21619v2--5fe32da76bc1.md) | arxiv       |
 | 2025-06-19T15:08:01+00:00 | arxiv:2506.16381v1 | [InstructTTSEval: Benchmarking Complex Natural-Language Instruction Following in Text-to-Speech Systems](papers/arxiv-2506-16381v1--be89a75cd6e3.md)               | arxiv       |
 | 2025-06-06T02:34:29+00:00 | arxiv:2506.05688v3 | [Voice Impression Control in Zero-Shot TTS](papers/arxiv-2506-05688v3--2f0bf6b7652a.md)                                                                            | arxiv       |
-| 2025-06-03T15:31:16+00:00 | arxiv:2506.02997v1 | [Controllable Text-to-Speech Synthesis with Masked-Autoencoded Style-Rich Representation](papers/arxiv-2506-02997v1--4ce36bb07f7e.md)                              | arxiv       |
 
 <!-- papers-index:end -->
 
