@@ -11,9 +11,11 @@ from topic_plugin import accept_topic
     [
         (
             "Speaker Generation",
-            "This work explores the task of synthesizing speech in nonexistent"
-            ' human-sounding voices. We call this task "speaker generation", and'
-            " present TacoSpawn, a recurrent attention-based text-to-speech model.",
+            (
+                "This work explores the task of synthesizing speech in nonexistent"
+                ' human-sounding voices. We call this task "speaker generation", and'
+                " present TacoSpawn, a recurrent attention-based text-to-speech model."
+            ),
             TopicDecision(True, "accepted"),
         ),
         (
@@ -33,8 +35,10 @@ from topic_plugin import accept_topic
         ),
         (
             "Copyright and AI Music",
-            "Users synthesize music with text prompts; new voice-cloning laws"
-            " regulate text-to-speech.",
+            (
+                "Users synthesize music with text prompts; new voice-cloning laws"
+                " regulate text-to-speech."
+            ),
             TopicDecision(False, "missing voice design signal"),
         ),
         (
